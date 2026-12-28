@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0058-length-of-last-word) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0022-generate-parentheses) |
 | [0119-pascals-triangle-ii](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0152-maximum-product-subarray) |
 ## Simulation
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0022-generate-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
 |  |
@@ -170,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0059-spiral-matrix-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
