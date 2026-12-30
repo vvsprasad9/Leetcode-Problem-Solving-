@@ -1,18 +1,20 @@
 class Solution {
     public int findMin(int[] arr) {
-        int val = Integer.MAX_VALUE;
-        int l = 0,r = arr.length-1;
-        while(l <= r){
-            int m = l + (r-l)/2;
+        int l = 0;
+        int target = 5000;
+        int h = arr.length-1;
+        while(l <= h){
+            int m = (l+h)/2;
             if(arr[l] <= arr[m]){
-                val = Math.min(val,arr[l]);
+                target = Math.min(target,arr[l]);
                 l = m + 1;
             }
             else{
-                val = Math.min(val,arr[m]);
-                r = m - 1;
+                target = Math.min(target,arr[m]);
+                h = m - 1;
             }
+
         }
-        return val;
+        return target;
     }
 }
