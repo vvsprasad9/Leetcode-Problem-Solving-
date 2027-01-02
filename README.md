@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0493-reverse-pairs](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0493-reverse-pairs) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0069-sqrtx) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3516-find-closest-person](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/3516-find-closest-person) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -177,4 +179,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0022-generate-parentheses) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vvsprasad9/Leetcode-Problem-Solving-/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
